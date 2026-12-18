@@ -1,1 +1,0 @@
-# proyelk-mini
